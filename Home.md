@@ -35,5 +35,9 @@ Mobile - 이흰샘, 백승찬, 조정욱
 H/W - 백승찬, 정재혁
 
 
+## 라이선스
+Tobaccoach is released under version 2.0 of the Apache License.
+
+
 ## 문의
 mokdonjr@naver.com
